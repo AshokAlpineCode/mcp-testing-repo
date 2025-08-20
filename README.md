@@ -1,3 +1,1 @@
-# mcp-testing-repo
-
-This is a README file for the mcp-testing-repo repository.
+updated the content in the mcp-testing-repo
